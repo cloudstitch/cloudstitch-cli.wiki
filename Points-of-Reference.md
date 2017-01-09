@@ -1,0 +1,1 @@
+The [now-cli](https://github.com/zeit/now-cli/) project is a really good one to model after (and borrow code from - it's open source). Those guys are **really** good at developer ui/ux (though their coding style is a bit hard to follow)
